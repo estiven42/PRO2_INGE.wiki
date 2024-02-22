@@ -5,7 +5,7 @@
 * [Modelo conceptual N-O](https://github.com/estiven42/PRO2_INGE/wiki/Modelo-Conceptual-NelsonOtavo)
 ---
 #### Análisis
-* [Requerimientos]()
-* [Casos de uso]()
+* [Requerimientos](https://github.com/estiven42/PRO2_INGE/wiki/Requerimientos)
+* [Casos de uso](https://github.com/estiven42/PRO2_INGE/wiki/Casos-de-uso)
 ---
 #### Diseño
