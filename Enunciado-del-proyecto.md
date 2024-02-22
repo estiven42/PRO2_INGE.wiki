@@ -1,0 +1,5 @@
+El proyecto consiste en la creación de un sistema de Tarjeta de Crédito 100% virtual para el banco DANDO. Los clientes completarán un formulario con información necesaria para evaluar la asignación de la tarjeta y su límite de crédito. Un empleado autorizado, tras autenticarse, tomará la decisión de aprobación y asignará un límite basado en la relación entre ingresos, gastos y deudas del solicitante.
+
+Si se aprueba la tarjeta, se asignará un número de 16 dígitos iniciando con "45*" dentro de la base de datos. Las compras realizadas generarán registros automáticos, permitiendo al cliente visualizar un reporte de sus usos. Para compras a plazos mayores a 3 cuotas, se aplicará un interés del 1.2% mensual sobre el saldo.
+
+El sistema calculará automáticamente pagos mínimos o totales, incluyendo los intereses correspondientes. Además, se implementará la opción de pago a través de PSE, con un servicio asociado para ajustar la información de la tarjeta tras cada transacción.
