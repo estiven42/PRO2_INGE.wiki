@@ -7,4 +7,4 @@
 | REQ-05      | Generación de número de tarjeta de 16 dígitos iniciando con 45 para los clientes aprobados.  |  Celda 1,1    | Celda 1,2    |
 | REQ-06      | D  | Celda 1,1     | Celda 1,2    |
 | REQ-07      | D  |  Celda 1,1    | Celda 1,2    |
-| REQ-08      | D  | Celda 1,1     | Celda 1,2    |
+| REQ-08      | Se espera obtener un reporte de movimiento por mes que tenga las ultimas diez transacciones ordenados por fechas  | Celda 1,1     | Celda 1,2    |
