@@ -8,4 +8,4 @@
 | REQ-06      | Realizar cálculos  para pagos mínimos y totales incluyendo  intereses  | N/A   |  Vinni  |
 | REQ-07      |  Aplicación de interés del 1.2% mensual sobre el saldo para compras a plazos mayores a 3 cuotas   |   N/A  |  Vinni  |
 | REQ-08|  Hacer una opción de pago a través de PSE|  Cliente   |  Vinni    |
-| REQ-0N | Se espera obtener un reporte de movimiento por mes que tenga las ultimas diez transacciones ordenados por fechas  |   N/A   |    Vinni   |
+| REQ-09 | Se espera obtener un reporte de movimiento por mes que tenga las ultimas diez transacciones ordenados por fechas  |   N/A   |    Vinni   |
