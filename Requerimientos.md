@@ -1,9 +1,9 @@
 |CÓDIGO        | DESCRIPCIÓN   |ROL            | USUARIO FUNCIONAL |
 | ------------ | ------------  | ------------  | ------------ |
-| REQ-01    | Hacer formulario de solicitud de cliente para los datos básicos y necesarios para la aprobación de la tarjeta de crédito.  |  Celda 1,1    | Cliente    |
-| REQ-02      | Realizar un apartado de autenticación para que el empleado entre a validar los datos del cliente hacer el respectivo análisis para la aprobación o rechazo de la tarjeta de crédito  | Celda 1,1     | Empleado    |
-| REQ-03      |Crear botón de aprobación o rechazo para que el empleado pueda ejecutarlos con respecto a los datos obtenidos |  Celda 1,1    | Empleado       |
-| REQ-04      | Generación de número de tarjeta de 16 dígitos iniciando con 45 para los clientes aprobados|     |  N/A   |                   
+| REQ-01    | Hacer formulario de solicitud de cliente para los datos básicos y necesarios para la aprobación de la tarjeta de crédito.  |  Cliente   |     |
+| REQ-02      | Realizar un apartado de autenticación para que el empleado entre a validar los datos del cliente hacer el respectivo análisis para la aprobación o rechazo de la tarjeta de crédito  | Empleado    |     |
+| REQ-03      |Crear botón de aprobación o rechazo para que el empleado pueda ejecutarlos con respecto a los datos obtenidos |  Empleado    |        |
+| REQ-04      | Generación de datos básicos y necesarios para la generación de la tarjeta de crédito con sus respectivas validaciones, para los clientes con tarjeta de crédito aprobado| N/A  |     |                   
 | REQ-05      |  |  Celda 1,1    | Celda 1,2    |
 | REQ-06      | D  | Celda 1,1     | Celda 1,2    |
 | REQ-07      | D  |  Celda 1,1    | Celda 1,2    |
