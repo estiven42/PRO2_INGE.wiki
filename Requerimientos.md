@@ -1,8 +1,8 @@
 |CÓDIGO        | DESCRIPCIÓN   |ROL            | USUARIO FUNCIONAL |
 | ------------ | ------------  | ------------  | ------------ |
-| REQ-01| Hacer formulario de solicitud de cliente para los datos básicos y necesarios para la aprobación de la tarjeta de crédito. (Nombre, numero telefonico, correo, direccion, historial bancario, y certificados) |  Cliente   |  Vinni|
+| REQ-01| Hacer formulario de solicitud de cliente para los datos básicos y necesarios para la aprobación de la tarjeta de crédito. (Nombre, numero telefónico, correo, dirección, historial bancario, y certificados) |  Cliente   |  Vinni|
 | REQ-02| Realizar un apartado de autenticación para que el empleado entre a validar los datos del cliente (correo y contraseña), hacer el respectivo análisis para la aprobación o rechazo de la tarjeta de crédito.  | Empleado    |  Vinni   |
-| REQ-03| Crear una opción de aprobación o rechazo para que el empleado pueda ejecutarlos con respecto a los datos obtenidos del formulario de solicitud |   Sistema    |    Vinni    |
+| REQ-03| Crear una opción de aprobación o rechazo en el modulo de ver la información de la solicitud junto a toda esta información, al final hacer las opciones para que el empleado pueda ejecutarlos con respecto a los datos obtenidos del formulario de solicitud |   Sistema    |    Vinni    |
 | REQ-04| Notificar para informar al cliente sobre la aprobación o rechazo de su solicitud de tarjeta de crédito en el correo electrónico del cliente, con la descripción y estado de su respectiva solicitud. |   Empleado    |    Vinni    |
 | REQ-05| Generación de datos básicos y necesarios para la generación de la tarjeta de crédito con sus respectivas validaciones, para los clientes con tarjeta de crédito aprobado| Empleado |  Vinni   |                   
 | REQ-06| Registro de compras realizadas, haciendo sus respectivas validaciones para la compra |   Sistema    |  Vinni  |
