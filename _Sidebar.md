@@ -1,8 +1,7 @@
 #### Modelo conceptual
 
 * [Enunciado del proyecto](https://github.com/estiven42/PRO2_INGE/wiki/Enunciado-del-proyecto)
-* [Modelo conceptual E-S](https://github.com/estiven42/PRO2_INGE/wiki/Modelo-Conceptual)
-* [Modelo conceptual N-O](https://github.com/estiven42/PRO2_INGE/wiki/Modelo-Conceptual-NelsonOtavo)
+* [Modelo conceptual](https://github.com/estiven42/PRO2_INGE/wiki/Modelo-Conceptual)
 ---
 #### Análisis
 * [Requerimientos](https://github.com/estiven42/PRO2_INGE/wiki/Requerimientos)
