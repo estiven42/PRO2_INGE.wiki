@@ -1,4 +1,4 @@
-|CÓDIGO        | DESCRIPCIÓN   |ROL            | USUARIO FUNCIONAL |
+|CÓDIGO        | DESCRIPCIÓN   |       ROL     | USUARIO FUNCIONAL |
 | ------------ | ------------  | ------------  | ------------ |
 | REQ-01| Hacer formulario de solicitud de cliente para los datos básicos y necesarios para la aprobación de la tarjeta de crédito. (Nombre, numero telefónico, correo, dirección, historial bancario, y certificados) |  Cliente   |  Vinni|
 | REQ-02| Realizar un apartado de autenticación para que el empleado entre a validar los datos del cliente (correo y contraseña), hacer el respectivo análisis para la aprobación o rechazo de la tarjeta de crédito.  | Empleado    |  Vinni   |
