@@ -8,3 +8,4 @@
 | [CU06](CU06) | Validar compras                     |                   |
 | [CU07](CU07) | Registrar pagos PSE                 |                   |
 | [CU08](CU08) | Generar reporte de movimientos      |                   |  
+| [CU09](CU09) | Formato de listado con datos de solicitudes|            |
