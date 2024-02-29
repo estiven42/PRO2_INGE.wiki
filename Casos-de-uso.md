@@ -1,10 +1,10 @@
-|           CASO DE USO               |         ACTOR            |
-|-------------------------------------|--------------------------|
-| Solicitar tarjeta de crédito        |         Cliente          |
-| Autenticar empleado                 |         Empleado         |
-| Aprobar o rechazar solicitud        |         Sistema          |
-| Notificar cliente                   |         Sistema          | 
-| Generar datos de tarjeta de crédito |         Empleado         | 
-| Validar compras                     |         Sistema          |
-| Registrar pagos PSE                 |         Sistema          |
-| Generar reporte de movimientos      |         Sistema          |  
+|           Código           |           CASO DE USO               |         Prioridad            |
+|----------------------------|-------------------------------------|------------------------------|
+| [CU01](CU01) | Solicitar tarjeta de crédito        |                                            |
+| [CU02](CU02) | Autenticar empleado                 |                  |
+| [CU03](CU03) | Aprobar o rechazar solicitud        |                   |
+| [CU04](CU04) | Notificar cliente                   |                   | 
+| [CU05](CU05) | Generar datos de tarjeta de crédito |                  | 
+| [CU06](CU06) | Validar compras                     |                   |
+| [CU07](CU07) | Registrar pagos PSE                 |                   |
+| [CU08](CU08) | Generar reporte de movimientos      |                   |  
