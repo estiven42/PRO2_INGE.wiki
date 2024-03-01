@@ -6,7 +6,7 @@
 | Datos salida          |  reporte de movimientos del mes pasado con la información: ultimas diez compras, fechas de cada compra y datos básicos de identificación(nombre, cedula, correo y fecha de la creación del reporte )                                                                 |
 | Datos entrada         |  Datos del cliente(nombre, cedula, correo y fecha de la creación del reporte ) y listados de transacciones del mes pasado                                                             |
 | Actor                 | N/A |
-| Requerimiento base   | RQ08                                                                                                                                                            |
+| Requerimiento base   | RQ-08                                                                                                                                                            |
 | Precondiciones       | La tarjeta se encuentre activa al finalizar el mes.                                                                                                                                           |
 | Postcondiciones      | Se envié correo electrónico a los clientes con estado activo de la tarjeta de crédito.                                           |
 | Mockup                | N/A     |
