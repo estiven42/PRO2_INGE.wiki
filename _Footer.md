@@ -6,6 +6,6 @@
 | Datos salida          | ID_Compra, FechaCompra, Monto, Cuotas, InteresMensual, NumeroTarjeta                                                          |
 | Actor                 | Sistema                                                                                                                       |
 | Requerimiento base   | RQ06|
-| Precondiciones       | Acceso a una cuenta bancaria en línea y saldo disponible|
+| Precondiciones       | Saldo disponible|
 | Postcondiciones      | N/A                                                                                                                                                             |
 | Mockup                | N/A                                                                                                                                                             |
