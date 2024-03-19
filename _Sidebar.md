@@ -9,4 +9,4 @@
 ---
 #### Diseño
 
-*[Diagrama de caso de uso](https://github.com/estiven42/PRO2_INGE/wiki/Diagrama-de-caso-de-uso)
+*  [Diagrama de caso de uso](https://github.com/estiven42/PRO2_INGE/wiki/Diagrama-de-caso-de-uso)
