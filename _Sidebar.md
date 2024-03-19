@@ -8,3 +8,5 @@
 * [Casos de uso](https://github.com/estiven42/PRO2_INGE/wiki/Casos-de-uso)
 ---
 #### Diseño
+
+[Diagrama de caso de uso](https://github.com/estiven42/PRO2_INGE/wiki/Diagrama-de-caso-de-uso)
