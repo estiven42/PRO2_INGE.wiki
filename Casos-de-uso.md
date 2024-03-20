@@ -9,4 +9,4 @@
 | [CU07](CU07) | Registrar pagos PSE                 |       Media            |
 | [CU08](CU08) | Generar reporte de movimientos      |       Baja            |  
 | [CU09](CU09) | Crear formato de listado con datos de solicitudes|    Alta        |
-| [CU10](CU10) | Validar pago de cliente | Media | 
+| [CU10](CU10) | Visualizar solicitudes de cliente | Media | 
